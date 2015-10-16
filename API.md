@@ -3,7 +3,9 @@ Vulcanus Unus utilizes [JSON-RPC 2.0](http://www.jsonrpc.org/specification) for 
 # Methods
 ## State
 ### State.ReadSwitch
+
 This method reads the state of a switch, passing its switch ID and returning the boolean of its status.
+
 **Permissions:**
 
 * ReadData
@@ -17,7 +19,9 @@ This method reads the state of a switch, passing its switch ID and returning the
 _Boolean_
 
 ### State.WriteSwitch
+
 This method writes the state of a switch, passing its switch ID and the boolean of its status, as well as an optional value of duration (in milliseconds). It returns the new state.
+
 **Permissions:**
 
 * WriteSwitchState
@@ -33,7 +37,9 @@ This method writes the state of a switch, passing its switch ID and the boolean 
 _Boolean_
 
 ### State.ToggleSwitch
+
 This method toggles the state of a switch, passing its switch ID and an optional value of duration (in milliseconds). It returns the new state.
+
 **Permissions:**
 
 * WriteSwitchState
@@ -46,9 +52,12 @@ This method toggles the state of a switch, passing its switch ID and an optional
 **Returns:**
 
 _Boolean_
+
 ## Session
 ### Session.Start
+
 This method makes the server aware that a session has started, and it receives back a string with the session ID.
+
 **Permissions:**
 
 **Parameters:**
@@ -56,8 +65,11 @@ This method makes the server aware that a session has started, and it receives b
 **Returns:**
 
 _String_
+
 ### Session.Stop
+
 This method makes the server aware that a session has been requested to stop.
+
 **Permissions:**
 
 **Parameters:**
@@ -67,16 +79,21 @@ This method makes the server aware that a session has been requested to stop.
 **Returns:**
 
 ### Session.ReadSessions
+
 This method makes the server aware that a session has been requested to stop.
+
 **Permissions:**
 
 **Parameters:**
 
 **Returns:**
+
 _Array_ Session
 
 ### Session.KillSession
+
 This method makes the server aware that a session has been requested to stop.
+
 **Permissions:**
 
 **Parameters:**
@@ -88,7 +105,8 @@ This method makes the server aware that a session has been requested to stop.
 ## Configuration
 ### Configuration.Read
 
-This method reads the entire device's configuration
+This method reads the entire device's configuration.
+
 **Permissions:**
 
 * ReadData
@@ -101,7 +119,8 @@ _Array_ Switch
 
 ### Configuration.ReadSwitch
 
-This method reads a switch's configuration
+This method reads a switch's configuration.
+
 **Permissions:**
 
 * ReadData
@@ -116,7 +135,8 @@ _Object_ Switch
 
 ### Configuration.WriteSwitch
 
-This method writes a switch's configuration
+This method writes a switch's configuration.
+
 **Permissions:**
 
 * WriteSwitchConfiguration
@@ -134,7 +154,7 @@ This method writes a switch's configuration
 
 ### Configuration.RemoveSwitch
 
-This method writes a removes a switch
+This method writes a removes a switch.
 
 **Permissions:**
 
